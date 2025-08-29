@@ -1,0 +1,1091 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		800475492E46C41E00307F38 /* WatchOS Drive With Me! Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 8004753F2E46C41C00307F38 /* WatchOS Drive With Me! Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8004755B2E4705A000307F38 /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8004755A2E4705A000307F38 /* MapKit.framework */; };
+		800E19562E54F92D00456589 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 80E63FAF2E4159F4007B3C68 /* WidgetKit.framework */; };
+		800E19572E54F92D00456589 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 80E63FB12E4159F5007B3C68 /* SwiftUI.framework */; };
+		800E19662E54F93000456589 /* WatchWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 800E19552E54F92D00456589 /* WatchWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		802333F62E4389F10094256D /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 80E63FAF2E4159F4007B3C68 /* WidgetKit.framework */; };
+		802333F72E4389F10094256D /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 80E63FB12E4159F5007B3C68 /* SwiftUI.framework */; };
+		802334062E4389F50094256D /* DriveWithMeWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 802333F52E4389F00094256D /* DriveWithMeWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		802960342E395DCF001AA0F4 /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 802960332E395DCF001AA0F4 /* MapKit.framework */; };
+		80589B5A2E62300700A77524 /* DriveWithMeIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 80589B592E62300700A77524 /* DriveWithMeIcon.icon */; };
+		80589B5B2E62300700A77524 /* DriveWithMeIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 80589B592E62300700A77524 /* DriveWithMeIcon.icon */; };
+		809B854B2E47B9D30004504A /* WatchConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 809B854A2E47B9D20004504A /* WatchConnectivity.framework */; };
+		809B854D2E47B9DA0004504A /* WatchConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 809B854C2E47B9DA0004504A /* WatchConnectivity.framework */; };
+		80CA4C6E2E42D9A00068F7B3 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 80E63FAF2E4159F4007B3C68 /* WidgetKit.framework */; };
+		80CA4C6F2E42D9A00068F7B3 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 80E63FB12E4159F5007B3C68 /* SwiftUI.framework */; };
+		80CA4C802E42D9A20068F7B3 /* DriveWithMeLiveActivitiesExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 80CA4C6D2E42D9A00068F7B3 /* DriveWithMeLiveActivitiesExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		800475472E46C41E00307F38 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8029601A2E3930B3001AA0F4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8004753E2E46C41C00307F38;
+			remoteInfo = "WatchOS Drive With Me! Watch App";
+		};
+		800E19642E54F93000456589 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8029601A2E3930B3001AA0F4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 800E19542E54F92D00456589;
+			remoteInfo = WatchWidgetsExtension;
+		};
+		802334042E4389F50094256D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8029601A2E3930B3001AA0F4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 802333F42E4389F00094256D;
+			remoteInfo = DriveWithMeWidgetsExtension;
+		};
+		80CA4C7E2E42D9A20068F7B3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8029601A2E3930B3001AA0F4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 80CA4C6C2E42D9A00068F7B3;
+			remoteInfo = DriveWithMeLiveActivitiesExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8004754A2E46C41E00307F38 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				800475492E46C41E00307F38 /* WatchOS Drive With Me! Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		800E196B2E54F93000456589 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				800E19662E54F93000456589 /* WatchWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		80D0734A2E4BE1D5007C5EF3 /* Embed ExtensionKit Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			name = "Embed ExtensionKit Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		80E63FC82E4159F7007B3C68 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				80CA4C802E42D9A20068F7B3 /* DriveWithMeLiveActivitiesExtension.appex in Embed Foundation Extensions */,
+				802334062E4389F50094256D /* DriveWithMeWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		8004753F2E46C41C00307F38 /* WatchOS Drive With Me! Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WatchOS Drive With Me! Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8004755A2E4705A000307F38 /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS26.0.sdk/System/Library/Frameworks/MapKit.framework; sourceTree = DEVELOPER_DIR; };
+		800E19552E54F92D00456589 /* WatchWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WatchWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		800E196C2E55047200456589 /* WatchWidgetsExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WatchWidgetsExtension.entitlements; sourceTree = "<group>"; };
+		802333F52E4389F00094256D /* DriveWithMeWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DriveWithMeWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		802960222E3930B3001AA0F4 /* Drive With Me!.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Drive With Me!.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		802960332E395DCF001AA0F4 /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
+		80589B592E62300700A77524 /* DriveWithMeIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = DriveWithMeIcon.icon; sourceTree = "<group>"; };
+		809B854A2E47B9D20004504A /* WatchConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WatchConnectivity.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS26.0.sdk/System/Library/Frameworks/WatchConnectivity.framework; sourceTree = DEVELOPER_DIR; };
+		809B854C2E47B9DA0004504A /* WatchConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WatchConnectivity.framework; path = System/Library/Frameworks/WatchConnectivity.framework; sourceTree = SDKROOT; };
+		80CA4C6D2E42D9A00068F7B3 /* DriveWithMeLiveActivitiesExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DriveWithMeLiveActivitiesExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		80E63FAF2E4159F4007B3C68 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		80E63FB12E4159F5007B3C68 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		80EAE57B2E44EF670043B4BB /* Drive With Me!.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Drive With Me!.entitlements"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		800E196A2E54F93000456589 /* Exceptions for "WatchWidgets" folder in "WatchWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 800E19542E54F92D00456589 /* WatchWidgetsExtension */;
+		};
+		8023340A2E4389F50094256D /* Exceptions for "DriveWithMeWidgets" folder in "DriveWithMeWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 802333F42E4389F00094256D /* DriveWithMeWidgetsExtension */;
+		};
+		8023340C2E4393600094256D /* Exceptions for "DriveWithMeLiveActivities" folder in "Drive With Me!" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				DriveWithMeLiveActivitiesLiveActivity.swift,
+			);
+			target = 802960212E3930B3001AA0F4 /* Drive With Me! */;
+		};
+		802960312E39584F001AA0F4 /* Exceptions for "RideBuddy" folder in "Drive With Me!" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 802960212E3930B3001AA0F4 /* Drive With Me! */;
+		};
+		80CA4C842E42D9A20068F7B3 /* Exceptions for "DriveWithMeLiveActivities" folder in "DriveWithMeLiveActivitiesExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 80CA4C6C2E42D9A00068F7B3 /* DriveWithMeLiveActivitiesExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		800475402E46C41D00307F38 /* WatchOS Drive With Me! Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "WatchOS Drive With Me! Watch App";
+			sourceTree = "<group>";
+		};
+		800E19582E54F92D00456589 /* WatchWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				800E196A2E54F93000456589 /* Exceptions for "WatchWidgets" folder in "WatchWidgetsExtension" target */,
+			);
+			path = WatchWidgets;
+			sourceTree = "<group>";
+		};
+		802333F82E4389F10094256D /* DriveWithMeWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8023340A2E4389F50094256D /* Exceptions for "DriveWithMeWidgets" folder in "DriveWithMeWidgetsExtension" target */,
+			);
+			path = DriveWithMeWidgets;
+			sourceTree = "<group>";
+		};
+		802960242E3930B3001AA0F4 /* RideBuddy */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				802960312E39584F001AA0F4 /* Exceptions for "RideBuddy" folder in "Drive With Me!" target */,
+			);
+			path = RideBuddy;
+			sourceTree = "<group>";
+		};
+		809B85612E482C790004504A /* Shared Files */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Shared Files";
+			sourceTree = "<group>";
+		};
+		80CA4C702E42D9A00068F7B3 /* DriveWithMeLiveActivities */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8023340C2E4393600094256D /* Exceptions for "DriveWithMeLiveActivities" folder in "Drive With Me!" target */,
+				80CA4C842E42D9A20068F7B3 /* Exceptions for "DriveWithMeLiveActivities" folder in "DriveWithMeLiveActivitiesExtension" target */,
+			);
+			path = DriveWithMeLiveActivities;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8004753C2E46C41C00307F38 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8004755B2E4705A000307F38 /* MapKit.framework in Frameworks */,
+				809B854B2E47B9D30004504A /* WatchConnectivity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		800E19522E54F92D00456589 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				800E19572E54F92D00456589 /* SwiftUI.framework in Frameworks */,
+				800E19562E54F92D00456589 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		802333F22E4389F00094256D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				802333F72E4389F10094256D /* SwiftUI.framework in Frameworks */,
+				802333F62E4389F10094256D /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8029601F2E3930B3001AA0F4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				802960342E395DCF001AA0F4 /* MapKit.framework in Frameworks */,
+				809B854D2E47B9DA0004504A /* WatchConnectivity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		80CA4C6A2E42D9A00068F7B3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80CA4C6F2E42D9A00068F7B3 /* SwiftUI.framework in Frameworks */,
+				80CA4C6E2E42D9A00068F7B3 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		802960192E3930B3001AA0F4 = {
+			isa = PBXGroup;
+			children = (
+				80589B592E62300700A77524 /* DriveWithMeIcon.icon */,
+				800E196C2E55047200456589 /* WatchWidgetsExtension.entitlements */,
+				809B85612E482C790004504A /* Shared Files */,
+				80EAE57B2E44EF670043B4BB /* Drive With Me!.entitlements */,
+				802960242E3930B3001AA0F4 /* RideBuddy */,
+				80CA4C702E42D9A00068F7B3 /* DriveWithMeLiveActivities */,
+				802333F82E4389F10094256D /* DriveWithMeWidgets */,
+				800475402E46C41D00307F38 /* WatchOS Drive With Me! Watch App */,
+				800E19582E54F92D00456589 /* WatchWidgets */,
+				802960322E395DCE001AA0F4 /* Frameworks */,
+				802960232E3930B3001AA0F4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		802960232E3930B3001AA0F4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				802960222E3930B3001AA0F4 /* Drive With Me!.app */,
+				80CA4C6D2E42D9A00068F7B3 /* DriveWithMeLiveActivitiesExtension.appex */,
+				802333F52E4389F00094256D /* DriveWithMeWidgetsExtension.appex */,
+				8004753F2E46C41C00307F38 /* WatchOS Drive With Me! Watch App.app */,
+				800E19552E54F92D00456589 /* WatchWidgetsExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		802960322E395DCE001AA0F4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				809B854A2E47B9D20004504A /* WatchConnectivity.framework */,
+				809B854C2E47B9DA0004504A /* WatchConnectivity.framework */,
+				802960332E395DCF001AA0F4 /* MapKit.framework */,
+				8004755A2E4705A000307F38 /* MapKit.framework */,
+				80E63FAF2E4159F4007B3C68 /* WidgetKit.framework */,
+				80E63FB12E4159F5007B3C68 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8004753E2E46C41C00307F38 /* WatchOS Drive With Me! Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8004754D2E46C41E00307F38 /* Build configuration list for PBXNativeTarget "WatchOS Drive With Me! Watch App" */;
+			buildPhases = (
+				8004753B2E46C41C00307F38 /* Sources */,
+				8004753C2E46C41C00307F38 /* Frameworks */,
+				8004753D2E46C41C00307F38 /* Resources */,
+				800E196B2E54F93000456589 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				800E19652E54F93000456589 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				800475402E46C41D00307F38 /* WatchOS Drive With Me! Watch App */,
+			);
+			name = "WatchOS Drive With Me! Watch App";
+			packageProductDependencies = (
+			);
+			productName = "WatchOS Drive With Me! Watch App";
+			productReference = 8004753F2E46C41C00307F38 /* WatchOS Drive With Me! Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		800E19542E54F92D00456589 /* WatchWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 800E19672E54F93000456589 /* Build configuration list for PBXNativeTarget "WatchWidgetsExtension" */;
+			buildPhases = (
+				800E19512E54F92D00456589 /* Sources */,
+				800E19522E54F92D00456589 /* Frameworks */,
+				800E19532E54F92D00456589 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				800E19582E54F92D00456589 /* WatchWidgets */,
+			);
+			name = WatchWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = WatchWidgetsExtension;
+			productReference = 800E19552E54F92D00456589 /* WatchWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		802333F42E4389F00094256D /* DriveWithMeWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 802334092E4389F50094256D /* Build configuration list for PBXNativeTarget "DriveWithMeWidgetsExtension" */;
+			buildPhases = (
+				802333F12E4389F00094256D /* Sources */,
+				802333F22E4389F00094256D /* Frameworks */,
+				802333F32E4389F00094256D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				802333F82E4389F10094256D /* DriveWithMeWidgets */,
+			);
+			name = DriveWithMeWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = DriveWithMeWidgetsExtension;
+			productReference = 802333F52E4389F00094256D /* DriveWithMeWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		802960212E3930B3001AA0F4 /* Drive With Me! */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8029602D2E3930B6001AA0F4 /* Build configuration list for PBXNativeTarget "Drive With Me!" */;
+			buildPhases = (
+				8029601E2E3930B3001AA0F4 /* Sources */,
+				8029601F2E3930B3001AA0F4 /* Frameworks */,
+				802960202E3930B3001AA0F4 /* Resources */,
+				80E63FC82E4159F7007B3C68 /* Embed Foundation Extensions */,
+				8004754A2E46C41E00307F38 /* Embed Watch Content */,
+				80D0734A2E4BE1D5007C5EF3 /* Embed ExtensionKit Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				80CA4C7F2E42D9A20068F7B3 /* PBXTargetDependency */,
+				802334052E4389F50094256D /* PBXTargetDependency */,
+				800475482E46C41E00307F38 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				802960242E3930B3001AA0F4 /* RideBuddy */,
+				809B85612E482C790004504A /* Shared Files */,
+			);
+			name = "Drive With Me!";
+			packageProductDependencies = (
+			);
+			productName = RideBuddy;
+			productReference = 802960222E3930B3001AA0F4 /* Drive With Me!.app */;
+			productType = "com.apple.product-type.application";
+		};
+		80CA4C6C2E42D9A00068F7B3 /* DriveWithMeLiveActivitiesExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 80CA4C832E42D9A20068F7B3 /* Build configuration list for PBXNativeTarget "DriveWithMeLiveActivitiesExtension" */;
+			buildPhases = (
+				80CA4C692E42D9A00068F7B3 /* Sources */,
+				80CA4C6A2E42D9A00068F7B3 /* Frameworks */,
+				80CA4C6B2E42D9A00068F7B3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				80CA4C702E42D9A00068F7B3 /* DriveWithMeLiveActivities */,
+			);
+			name = DriveWithMeLiveActivitiesExtension;
+			packageProductDependencies = (
+			);
+			productName = DriveWithMeLiveActivitiesExtension;
+			productReference = 80CA4C6D2E42D9A00068F7B3 /* DriveWithMeLiveActivitiesExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8029601A2E3930B3001AA0F4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					8004753E2E46C41C00307F38 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					800E19542E54F92D00456589 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					802333F42E4389F00094256D = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					802960212E3930B3001AA0F4 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					80CA4C6C2E42D9A00068F7B3 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 8029601D2E3930B3001AA0F4 /* Build configuration list for PBXProject "Drive With Me!" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 802960192E3930B3001AA0F4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 802960232E3930B3001AA0F4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				802960212E3930B3001AA0F4 /* Drive With Me! */,
+				80CA4C6C2E42D9A00068F7B3 /* DriveWithMeLiveActivitiesExtension */,
+				802333F42E4389F00094256D /* DriveWithMeWidgetsExtension */,
+				8004753E2E46C41C00307F38 /* WatchOS Drive With Me! Watch App */,
+				800E19542E54F92D00456589 /* WatchWidgetsExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8004753D2E46C41C00307F38 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80589B5B2E62300700A77524 /* DriveWithMeIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		800E19532E54F92D00456589 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		802333F32E4389F00094256D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		802960202E3930B3001AA0F4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80589B5A2E62300700A77524 /* DriveWithMeIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		80CA4C6B2E42D9A00068F7B3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8004753B2E46C41C00307F38 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		800E19512E54F92D00456589 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		802333F12E4389F00094256D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8029601E2E3930B3001AA0F4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		80CA4C692E42D9A00068F7B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		800475482E46C41E00307F38 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8004753E2E46C41C00307F38 /* WatchOS Drive With Me! Watch App */;
+			targetProxy = 800475472E46C41E00307F38 /* PBXContainerItemProxy */;
+		};
+		800E19652E54F93000456589 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 800E19542E54F92D00456589 /* WatchWidgetsExtension */;
+			targetProxy = 800E19642E54F93000456589 /* PBXContainerItemProxy */;
+		};
+		802334052E4389F50094256D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 802333F42E4389F00094256D /* DriveWithMeWidgetsExtension */;
+			targetProxy = 802334042E4389F50094256D /* PBXContainerItemProxy */;
+		};
+		80CA4C7F2E42D9A20068F7B3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 80CA4C6C2E42D9A00068F7B3 /* DriveWithMeLiveActivitiesExtension */;
+			targetProxy = 80CA4C7E2E42D9A20068F7B3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8004754B2E46C41E00307F38 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = DriveWithMeIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "WatchOS Drive With Me! Watch App/WatchOS Drive With Me! Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Drive With Me!";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = aiden.DriveWithMe;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = aiden.DriveWithMe.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		8004754C2E46C41E00307F38 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = DriveWithMeIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "WatchOS Drive With Me! Watch App/WatchOS Drive With Me! Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Drive With Me!";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = aiden.DriveWithMe;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = aiden.DriveWithMe.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		800E19682E54F93000456589 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = WatchWidgetsExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WatchWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WatchWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = aiden.DriveWithMe.watchkitapp.WatchWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		800E19692E54F93000456589 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = WatchWidgetsExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WatchWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WatchWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = aiden.DriveWithMe.watchkitapp.WatchWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		802334072E4389F50094256D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DriveWithMeWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DriveWithMeWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2;
+				PRODUCT_BUNDLE_IDENTIFIER = aiden.DriveWithMe.DriveWithMeWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		802334082E4389F50094256D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DriveWithMeWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DriveWithMeWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2;
+				PRODUCT_BUNDLE_IDENTIFIER = aiden.DriveWithMe.DriveWithMeWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8029602B2E3930B6001AA0F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8029602C2E3930B6001AA0F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8029602E2E3930B6001AA0F4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = DriveWithMeIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Drive With Me!.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RideBuddy/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "We need your location to track your time and distance, start and stop points, and to easily add your current location to the log.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "We need your location to track your time and distance, start and stop points, and to easily add your current location to the log.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We need your location to track your time and distance, start and stop points, and to easily add your current location to the log.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "We use motion detection to determine if you are driving to automatically start and stop trip tracking.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 7;
+				PRODUCT_BUNDLE_IDENTIFIER = aiden.DriveWithMe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8029602F2E3930B6001AA0F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = DriveWithMeIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Drive With Me!.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RideBuddy/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "We need your location to track your time and distance, start and stop points, and to easily add your current location to the log.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "We need your location to track your time and distance, start and stop points, and to easily add your current location to the log.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "We need your location to track your time and distance, start and stop points, and to easily add your current location to the log.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "We use motion detection to determine if you are driving to automatically start and stop trip tracking.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 7;
+				PRODUCT_BUNDLE_IDENTIFIER = aiden.DriveWithMe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		80CA4C812E42D9A20068F7B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DriveWithMeLiveActivities/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DriveWithMeLiveActivities;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2;
+				PRODUCT_BUNDLE_IDENTIFIER = aiden.DriveWithMe.DriveWithMeLiveActivities;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		80CA4C822E42D9A20068F7B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 5FA35JTA4Z;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DriveWithMeLiveActivities/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DriveWithMeLiveActivities;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2;
+				PRODUCT_BUNDLE_IDENTIFIER = aiden.DriveWithMe.DriveWithMeLiveActivities;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8004754D2E46C41E00307F38 /* Build configuration list for PBXNativeTarget "WatchOS Drive With Me! Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8004754B2E46C41E00307F38 /* Debug */,
+				8004754C2E46C41E00307F38 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		800E19672E54F93000456589 /* Build configuration list for PBXNativeTarget "WatchWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				800E19682E54F93000456589 /* Debug */,
+				800E19692E54F93000456589 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		802334092E4389F50094256D /* Build configuration list for PBXNativeTarget "DriveWithMeWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				802334072E4389F50094256D /* Debug */,
+				802334082E4389F50094256D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8029601D2E3930B3001AA0F4 /* Build configuration list for PBXProject "Drive With Me!" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8029602B2E3930B6001AA0F4 /* Debug */,
+				8029602C2E3930B6001AA0F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8029602D2E3930B6001AA0F4 /* Build configuration list for PBXNativeTarget "Drive With Me!" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8029602E2E3930B6001AA0F4 /* Debug */,
+				8029602F2E3930B6001AA0F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		80CA4C832E42D9A20068F7B3 /* Build configuration list for PBXNativeTarget "DriveWithMeLiveActivitiesExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				80CA4C812E42D9A20068F7B3 /* Debug */,
+				80CA4C822E42D9A20068F7B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8029601A2E3930B3001AA0F4 /* Project object */;
+}
